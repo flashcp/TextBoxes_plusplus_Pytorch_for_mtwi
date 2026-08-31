@@ -1,3 +1,5 @@
+
+
 # TextBoxes_plusplus_Pytorch_for_mtwi
   TextBoxes++在天池"MTWI 2018 挑战赛二：网络图像的文本检测"比赛上的应用
 ### 一、简介  
@@ -14,7 +16,7 @@
  * torchvision          0.5.0+cu92  <br>
  * Google colab默认环境可正常运行  <br>
 ### 五、使用方法
- 参数设置可以参考train.py，test_mtwi.py 文件中的parser参数，以下是两个示例。
+ 参数设置可以参考train.py，test_mtwi.py，eval_mtwi.py 文件中的parser参数，以下是两个示例。
  1. train:  <br>
  ``!python train.py --dataset mtwi384 --dataset_root /content/mtwi_2018_train --batch_size 8 --lr 1e-4``  <br>
  2. test:   <br>
